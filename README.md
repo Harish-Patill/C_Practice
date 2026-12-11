@@ -275,6 +275,11 @@ gcc filename.c -o output
 19 Endianness
 
 01-WAP to find the endianness of your machine.
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+20 Macros
+
+01-Write a macro to swap two elements, the elements can be of any data type.
 -----------------------------------------------------------------------------------------------------------------------------------------
 Projects
 
