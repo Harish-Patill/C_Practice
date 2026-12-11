@@ -6,12 +6,12 @@
 
 int main(){
     int a=10;
-    float b=22.6;
+    int b=22;
 
     SWAP(a,b);
 
     printf("A: %d\n",a);
-    printf("B: %f\n",b);
+    printf("B: %d\n",b);
 
     return 0;
 }
