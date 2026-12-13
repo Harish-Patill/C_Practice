@@ -45,6 +45,7 @@ gcc filename.c -o output
 14-WAP to Convert Fahrenheit To Celsius.
 15-WAP to Find the Size of int, float, double and char.
 16-WAP to print prime numbers till N.
+17-WAP to get seg fault
 -----------------------------------------------------------------------------------------------------------------------------------------
 2. If-Else Condition
 
@@ -137,7 +138,7 @@ gcc filename.c -o output
 30-Given an array, start at index 0 and read the value there. Jump forward in the array by that many positions. 
    Keep repeating this reading the value at the new index and jumping forward by that amount while incrementing a counter each time. 
    Find how many jumps (counts) it takes to reach or go past the end of the array.
-
+31-WAP to find the 3rd largest element from the array without modifying the array
 -----------------------------------------------------------------------------------------------------------------------------------------
 9. Functions
 
