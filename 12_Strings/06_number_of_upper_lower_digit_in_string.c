@@ -18,5 +18,3 @@ int main(){
 	
 	printf("Upper: %d\nLower: %d\nDigit: %d\n",upper,lower,digit);
 }
-
-

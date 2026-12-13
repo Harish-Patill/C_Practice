@@ -10,6 +10,8 @@ int main(){
 		//hehe;
 	}
 
+	// for(i=0;name[i] != '\0';i++);
+	
 	printf("The length of the string %s is %d\n",name,i);
 
 	return 0;
